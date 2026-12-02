@@ -1,0 +1,6 @@
+{
+  "name": "SleepCare ISI - แบบประเมินปัญหาการนอนหลับ",
+  "description": "เว็บแอปพลิเคชันประเมินปัญหาการนอนหลับ (Insomnia Severity Index) พร้อมระบบสมาชิก ประวัติรายบุคคล แดชบอร์ดสถิติ และเชื่อมต่อฐานข้อมูล Google Sheets",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
